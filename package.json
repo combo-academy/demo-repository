@@ -2,14 +2,32 @@
   "name": "northstar-studio-site",
   "version": "1.0.0",
   "private": true,
-  "description": "A professional static landing page built with Tailwind CSS v4.",
+  "description": "A professional static landing page built with Nuxt 4 and Tailwind CSS v4.",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./styles.css --minify",
-    "watch": "tailwindcss -i ./src/input.css -o ./styles.css --watch"
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.0",
-    "tailwindcss": "^4.1.0"
+    "@tailwindcss/cli": "^4.3.5",
+    "nuxt": "^4.0.0",
+    "tailwindcss": "^4.3.5"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/combo-academy/demo-repository.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/combo-academy/demo-repository/issues"
+  },
+  "homepage": "https://github.com/combo-academy/demo-repository#readme",
+  "dependencies": {
+    "nuxt": "^4.4.5"
+  }
 }
